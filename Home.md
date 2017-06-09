@@ -7,4 +7,4 @@ By using _Image Processing_ techniques, this software will identify the contours
 This is a free and open source project since its conception and will remain as so. If you have any issues/requests, your contact will be well received. 
 
 ## Disclaimer!!
-This software is comes with no guarantees of precision of its produced measurements, although it is tested in order to check its precision and compare the results with manual measurements. 
+This software comes with no guarantees of precision of its produced measurements, although it is tested in order to check its precision and compare the results with manual measurements. 
